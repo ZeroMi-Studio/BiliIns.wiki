@@ -15,7 +15,8 @@
 2. 或通过命令行启动：
    ```bash
    python python/main.py #系统装有Python
-   python/python.exe python/main.py #使用程序自带编译器
+   
+python/python.exe python/main.py #使用程序自带编译器
    ```
 3. 成功启动后将自动打开浏览器访问 `http://127.0.0.1:1145`
 
